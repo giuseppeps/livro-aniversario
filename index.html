@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Era uma vez, Aly e Zap...</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="scene">
+        <section class="book-shell" id="bookShell" aria-live="polite">
+            <button class="book-cover" id="bookCover" type="button" aria-label="Abrir livro de histórias">
+                <p>Toque para abrir</p>
+            </button>
+
+            <section class="book-content" id="bookContent" aria-hidden="true">
+                <div class="page-turn-overlay" id="pageTurnOverlay" aria-hidden="true"></div>
+
+                <section class="page-layout" id="pageLayout">
+                    <section class="current-page-area">
+                        <div class="page-surface">
+                            <header class="page-header">
+                                <p class="page-text" id="pageText"></p>
+                            </header>
+
+                            <section class="puzzle-wrap">
+                                <div class="puzzle-grid" id="puzzleGrid" aria-label="Quebra-cabeca 3x3"></div>
+                                <div class="full-image-reveal hidden" id="fullImageReveal" aria-hidden="true"></div>
+                            </section>
+
+                            <p class="status-message" id="statusMessage">Monte a lembranca para virar a pagina.</p>
+                            <p class="page-counter" id="pageCounter">1</p>
+                        </div>
+                    </section>
+                </section>
+
+                <section class="final-screen hidden" id="finalScreen" aria-hidden="true">
+                    <div class="page-surface final-page-surface" id="finalPageSurface"></div>
+                </section>
+
+                <div class="final-controls hidden" id="finalControls">
+                    <button id="albumPrevBtn" class="album-nav-btn" aria-label="Página anterior">&#8592;</button>
+                    <button id="restartButton" type="button" class="final-restart-btn">Recomeçar</button>
+                    <button id="albumNextBtn" class="album-nav-btn" aria-label="Próxima página">&#8594;</button>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
